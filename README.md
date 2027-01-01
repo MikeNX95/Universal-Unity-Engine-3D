@@ -11,7 +11,6 @@ not a 2D-to-3D filter).
 <!-- TODO (MikeNX95): add screenshots taken on your PC. The two below are previews rendered on Linux with
      placeholder art; replace them with real ones before release. -->
 [Library]<img width="3840" height="2007" alt="image" src="https://github.com/user-attachments/assets/758c5b55-d692-4466-a192-00ff711f23f4" />
-)
 [Game page]<img width="3837" height="2013" alt="image" src="https://github.com/user-attachments/assets/90dc2f43-089a-4176-82fc-7f4102035692" />
 
 - **Download:** [Latest release](REPLACE_WITH_RELEASES_URL)
