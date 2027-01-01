@@ -12,7 +12,7 @@ package into a game's folder, so the game renders in Native stereoscopic 3D
 <img width="3840" height="2007" alt="image" src="https://github.com/user-attachments/assets/758c5b55-d692-4466-a192-00ff711f23f4" />
 <img width="3837" height="2013" alt="image" src="https://github.com/user-attachments/assets/90dc2f43-089a-4176-82fc-7f4102035692" />
 
-- **Download:** [Latest release](REPLACE_WITH_RELEASES_URL)
+- **Download:** [Latest release](https://github.com/MikeNX95/Universal-Unity-Engine-3D/releases/download/App/UniversalUnityEngine3D.exe)
 - **Discord:** [Join the server](https://discord.gg/tuvzHG6Wq)
 - **Support:** [Patreon](https://patreon.com/MikeNX95) · [Ko-fi](https://ko-fi.com/mikenx95)
 
