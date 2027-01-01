@@ -13,7 +13,7 @@ package into a game's folder, so the game renders in Native stereoscopic 3D
 <img width="3837" height="2013" alt="image" src="https://github.com/user-attachments/assets/90dc2f43-089a-4176-82fc-7f4102035692" />
 
 - **Download:** [Latest release](REPLACE_WITH_RELEASES_URL)
-- **Discord:** [Join the server]([[[REPLACE_WITH_DISCORD_INVITE](https://discord.gg/tuvzHG6Wq)](https://discord.com/channels/515703864616288257/1588625315750477967)](https://discord.gg/tuvzHG6Wq))
+- **Discord:** [Join the server](https://discord.gg/tuvzHG6Wq)
 - **Support:** [Patreon](https://patreon.com/MikeNX95) · [Ko-fi](https://ko-fi.com/mikenx95)
 
 ---
