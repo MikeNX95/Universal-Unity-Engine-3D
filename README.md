@@ -5,8 +5,7 @@ Version 1.3.1 · Windows 10/11 and Linux · Created by **@MikeNX95**
 
 Universal Unity Engine 3D (UUE3D) finds the Unity games installed on your PC, shows them in a clean library with
 covers, backgrounds and logos, and starts them for you. Its **3D Inject** button downloads the **UnityStereo3D**
-package into a game's folder, so the game renders a separate left-eye and right-eye camera (true stereoscopic 3D,
-not a 2D-to-3D filter).
+package into a game's folder, so the game renders in Native stereoscopic 3D
 
 <!-- TODO (MikeNX95): add screenshots taken on your PC. The two below are previews rendered on Linux with
      placeholder art; replace them with real ones before release. -->
@@ -63,13 +62,16 @@ not a 2D-to-3D filter).
 
 This is the package that 3D Inject installs:
 
-- **Compatibility:** Mono and IL2CPP games; Built-in, URP, HDRP and custom renderers; D3D11, D3D9 and OpenGL; finds
+- **Compatibility:**  D3D11, D3D9 and OpenGL; Coming soon Vulkan
   the game camera by itself, even in stripped builds.
 - **Comfort and alignment:** sharp HUD and menu depth, softer cutscenes, per-scene depth and convergence tuning,
   orientation checks and edge masking.
-- **Output modes:** side-by-side, top-bottom, line and column interleaved, and checkerboard, plus an in-game overlay
+- **Output modes:** side-by-side, top-bottom, line and column interleaved, Leia SR (weaved), and Light field display (Zondision) plus an in-game overlay
   (**Insert** key) with FPS and hotkeys.
 - **Diagnostics:** detailed logs and **F4** frame dumps, to help support new games.
+
+<img width="807" height="1629" alt="image" src="https://github.com/user-attachments/assets/d6f54933-7cc8-4267-90d2-7845b9a922e6" />
+
 
 ---
 
@@ -83,8 +85,6 @@ This is the package that 3D Inject installs:
 The program isn't code-signed, so Windows SmartScreen may warn the first time: choose **More info → Run anyway**.
 
 ### Windows (from source)
-
-Needs **Python 3.10 or newer** ([python.org](https://www.python.org/downloads/), tick *Add to PATH*).
 
 1. Download and unpack the source.
 2. Double-click **`run.bat`**. The first time, it installs Pillow (the only dependency).
