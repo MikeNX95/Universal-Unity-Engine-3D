@@ -9,7 +9,8 @@ package into a game's folder, so the game renders in Native stereoscopic 3D
 
 <!-- TODO (MikeNX95): add screenshots taken on your PC. The two below are previews rendered on Linux with
      placeholder art; replace them with real ones before release. -->
-<img width="3840" height="2007" alt="image" src="https://github.com/user-attachments/assets/758c5b55-d692-4466-a192-00ff711f23f4" />
+<<img width="3839" height="2008" alt="Screenshot 2027-01-01 020143" src="https://github.com/user-attachments/assets/bd5ff9e5-7aea-402a-941c-4d896fde02ca" />
+>
 <img width="3837" height="2013" alt="image" src="https://github.com/user-attachments/assets/90dc2f43-089a-4176-82fc-7f4102035692" />
 
 - **Download:** [Latest release](https://github.com/MikeNX95/Universal-Unity-Engine-3D/releases/download/App/UniversalUnityEngine3D.exe)
